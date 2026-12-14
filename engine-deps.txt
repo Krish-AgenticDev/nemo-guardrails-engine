@@ -1,0 +1,14 @@
+# Core Policy Guardrails & LLM Client
+langchain-groq>=0.2.0
+nemoguardrails>=0.11.0
+
+# Vector Retrieval & Splitters
+faiss-cpu>=1.8.0
+fastembed>=0.4.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain>=0.3.0
+
+# Web Console Interface
+streamlit>=1.39.0
